@@ -1,0 +1,18 @@
+body {
+    background-color: mediumturquoise; 
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#title {
+    color: purple;
+}
+
+#m1, #m2, #m3 {
+    color: blue;
+}
+
+#p1, #p2, #p3 {
+    color: palevioletred;
+    font-style: italic;
+}
